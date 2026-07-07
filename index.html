@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stratalogic Internal Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#2563eb,#06b6d4);
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    background:rgba(0,0,0,0.25);
+    padding:20px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+    color:#dbeafe;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.hero h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.6;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    color:#1e293b;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.6;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:rgba(0,0,0,.25);
+}
+
+.button{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#facc15;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#fde047;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>STRATALOGIC</h1>
+<p>Internal Company Website</p>
+</header>
+
+<div class="container">
+
+<div class="hero">
+<h2>Welcome to Stratalogic</h2>
+
+<p>
+This internal website is hosted on an Ubuntu Apache Server.
+It is designed for employees to access company services and resources
+within the organization's network.
+</p>
+
+<a class="button" href="#">Company Portal</a>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌐 Web Server</h3>
+<p>
+Apache Web Server running on Ubuntu Linux with secure internal access.
+</p>
+</div>
+
+<div class="card">
+<h3>🔒 Network Security</h3>
+<p>
+Protected using UFW Firewall with access restricted to authorized users.
+</p>
+</div>
+
+<div class="card">
+<h3>⚙️ DevOps</h3>
+<p>
+Website source code is maintained in GitHub and automatically deployed using Vercel.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p><strong>Capstone Project</strong></p>
+<p>Networking & Cybersecurity | Stratalogic | 2026</p>
+</footer>
+
+</body>
+</html>

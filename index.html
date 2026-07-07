@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Stratalogic Internal Website</title>
 
 <style>
@@ -11,68 +10,109 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family:'Segoe UI',Arial,sans-serif;
 }
 
 body{
-    background:linear-gradient(135deg,#0f172a,#2563eb,#06b6d4);
-    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1d4ed8,#06b6d4);
     color:white;
 }
 
 header{
-    background:rgba(0,0,0,0.25);
-    padding:20px;
-    text-align:center;
-    box-shadow:0 3px 10px rgba(0,0,0,.3);
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(8px);
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
-header h1{
-    font-size:42px;
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#FFD700;
 }
 
-header p{
-    margin-top:10px;
-    font-size:18px;
-    color:#dbeafe;
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
 }
 
-.container{
-    width:90%;
-    max-width:1100px;
-    margin:auto;
-    padding:50px 0;
+nav a:hover{
+    color:#FFD700;
 }
 
 .hero{
     text-align:center;
-    margin-bottom:40px;
+    padding:80px 20px;
 }
 
-.hero h2{
-    font-size:38px;
-    margin-bottom:15px;
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
 }
 
 .hero p{
-    font-size:20px;
-    line-height:1.6;
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.update{
+    background:#22c55e;
+    color:white;
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#FFD700;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    background:#facc15;
+    transform:scale(1.05);
+}
+
+.section{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.section h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
 }
 
 .cards{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:25px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
 }
 
 .card{
     background:white;
     color:#1e293b;
-    width:300px;
-    padding:25px;
+    padding:30px;
     border-radius:15px;
-    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
     transition:.3s;
 }
 
@@ -85,30 +125,32 @@ header p{
     margin-bottom:15px;
 }
 
-.card p{
-    line-height:1.6;
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+}
+
+.stat{
+    background:rgba(255,255,255,.1);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat h1{
+    color:#FFD700;
+    font-size:42px;
 }
 
 footer{
+    background:#020617;
+    padding:35px;
     text-align:center;
-    padding:20px;
-    margin-top:40px;
-    background:rgba(0,0,0,.25);
 }
 
-.button{
-    display:inline-block;
-    margin-top:25px;
-    padding:14px 30px;
-    background:#facc15;
-    color:black;
-    text-decoration:none;
-    border-radius:30px;
-    font-weight:bold;
-}
-
-.button:hover{
-    background:#fde047;
+footer p{
+    margin:8px;
 }
 </style>
 
@@ -117,46 +159,136 @@ footer{
 <body>
 
 <header>
-<h1>STRATALOGIC</h1>
-<p>Internal Company Website</p>
+
+<div class="logo">
+STRATALOGIC
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+</nav>
+
 </header>
 
-<div class="container">
-
 <div class="hero">
-<h2>Welcome to Stratalogic</h2>
+
+<h1>Welcome to Stratalogic</h1>
 
 <p>
-This internal website is hosted on an Ubuntu Apache Server.
-It is designed for employees to access company services and resources
-within the organization's network.
+
+Providing secure enterprise networking,
+cybersecurity, cloud infrastructure,
+and IT management solutions.
+
 </p>
 
-<a class="button" href="#">Company Portal</a>
+<div class="update">
+🚀 Version 2.0 Successfully Deployed via GitHub & Vercel
+</div>
+
+<br>
+
+<a class="button" href="#">
+Launch Company Portal
+</a>
 
 </div>
+
+<div class="section">
+
+<h2>Our Services</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>🌐 Web Server</h3>
+<h3>🌐 Web Hosting</h3>
 <p>
-Apache Web Server running on Ubuntu Linux with secure internal access.
+Ubuntu 20.04 Apache Web Server hosting secure internal websites.
 </p>
 </div>
 
 <div class="card">
-<h3>🔒 Network Security</h3>
+<h3>🔒 Cyber Security</h3>
 <p>
-Protected using UFW Firewall with access restricted to authorized users.
+Firewalls, SIEM, vulnerability management and security monitoring.
 </p>
 </div>
 
 <div class="card">
-<h3>⚙️ DevOps</h3>
+<h3>⚙ DevOps</h3>
 <p>
-Website source code is maintained in GitHub and automatically deployed using Vercel.
+GitHub repository integrated with Vercel for automatic deployments.
 </p>
+</div>
+
+<div class="card">
+<h3>🖥 System Administration</h3>
+<p>
+Windows Server, Active Directory, DNS, DHCP and Linux administration.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Company Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h1>500+</h1>
+<p>Projects Delivered</p>
+</div>
+
+<div class="stat">
+<h1>99%</h1>
+<p>Client Satisfaction</p>
+</div>
+
+<div class="stat">
+<h1>24/7</h1>
+<p>Monitoring</p>
+</div>
+
+<div class="stat">
+<h1>100%</h1>
+<p>Secure Infrastructure</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Technology Stack</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🐧 Ubuntu</h3>
+<p>Ubuntu 20.04 LTS</p>
+</div>
+
+<div class="card">
+<h3>🌍 Apache</h3>
+<p>Apache Web Server</p>
+</div>
+
+<div class="card">
+<h3>💻 GitHub</h3>
+<p>Version Control & Source Code</p>
+</div>
+
+<div class="card">
+<h3>☁ Vercel</h3>
+<p>Automatic CI/CD Deployment</p>
 </div>
 
 </div>
@@ -164,8 +296,25 @@ Website source code is maintained in GitHub and automatically deployed using Ver
 </div>
 
 <footer>
-<p><strong>Capstone Project</strong></p>
-<p>Networking & Cybersecurity | Stratalogic | 2026</p>
+
+<h2>Stratalogic Internal Website</h2>
+
+<p>
+Networking & Cybersecurity Capstone Project
+</p>
+
+<p>
+Hosted on Ubuntu • Apache • GitHub • Vercel
+</p>
+
+<p>
+Version 2.0 | Updated July 2026
+</p>
+
+<p>
+© 2026 Stratalogic. All Rights Reserved.
+</p>
+
 </footer>
 
 </body>
